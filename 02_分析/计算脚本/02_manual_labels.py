@@ -101,6 +101,7 @@ def main() -> None:
     df = pd.DataFrame(rows)
     df.to_csv(OUT / "差评人工标注_30条.csv", index=False, encoding="utf-8-sig")
     df[df["match"] == "不一致"].to_csv(OUT / "待解释差异.csv", index=False, encoding="utf-8-sig")
+    may = reviews[reviews["date"].dt.strftime("%Y-%m") == "2026-05"]
     summary = {
         "n": int(len(df)),
         "match": int((df["match"] == "一致").sum()),
@@ -110,6 +111,12 @@ def main() -> None:
         "irony_rows": int((df["is_irony"] == "是").sum()),
         "empty_rows": int((df["text"] == "").sum()),
         "mismatch_ids": df.loc[df["match"] == "不一致", "review_id"].tolist(),
+        "sampling_frame": {
+            "month": "2026-05",
+            "reviews_rows": int(len(may)),
+            "negative_rows": int((may["star"] <= 2).sum()),
+            "negative_rate": round(float((may["star"] <= 2).mean()) * 100, 2),
+        },
     }
     (MID / "manual_label_summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(summary, ensure_ascii=False, indent=2))

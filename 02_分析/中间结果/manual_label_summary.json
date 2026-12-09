@@ -16,5 +16,11 @@
   "mismatch_ids": [
     "V02221",
     "V02296"
-  ]
+  ],
+  "sampling_frame": {
+    "month": "2026-05",
+    "reviews_rows": 191,
+    "negative_rows": 77,
+    "negative_rate": 40.31
+  }
 }
