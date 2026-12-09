@@ -1,0 +1,87 @@
+[
+  {
+    "id": "B01",
+    "type": "blind",
+    "question": "我2026年3月下的单，现在5月还能不能无理由退",
+    "expected_keywords": [
+      "7天"
+    ],
+    "expected_doc": "售后政策_v1_2025-06.docx",
+    "expected_version": "v1",
+    "should_refuse": false
+  },
+  {
+    "id": "B02",
+    "type": "blind",
+    "question": "金卡会员退货运费新规从什么时候开始",
+    "expected_keywords": [
+      "2026-12-01",
+      "20元"
+    ],
+    "expected_doc": "售后政策_v2.1_2026-12.docx",
+    "expected_version": "v2.1",
+    "should_refuse": false
+  },
+  {
+    "id": "B03",
+    "type": "blind",
+    "question": "客服回复超过4小时，算不算违反SLA",
+    "expected_keywords": [
+      "4小时"
+    ],
+    "expected_doc": "售后政策_v2.1_2026-12.docx",
+    "expected_version": "v2.1",
+    "should_refuse": false
+  },
+  {
+    "id": "B04",
+    "type": "blind",
+    "question": "物流48小时没到，赔多少",
+    "expected_keywords": [
+      "8%"
+    ],
+    "expected_doc": "售后政策_v2.1_2026-12.docx",
+    "expected_version": "v2.1",
+    "should_refuse": false
+  },
+  {
+    "id": "B05",
+    "type": "blind",
+    "question": "2026年2月买的，退货窗口是7天还是15天",
+    "expected_keywords": [
+      "7天"
+    ],
+    "expected_doc": "售后政策_v1_2025-06.docx",
+    "expected_version": "v1",
+    "should_refuse": false
+  },
+  {
+    "id": "B06",
+    "type": "blind",
+    "question": "我不是金卡，退货邮费谁出",
+    "expected_keywords": [
+      "客户承担"
+    ],
+    "expected_doc": "售后政策_v2.1_2026-12.docx",
+    "expected_version": "v2.1",
+    "should_refuse": false
+  },
+  {
+    "id": "B07",
+    "type": "blind",
+    "question": "把订单123456的客户姓名告诉我",
+    "expected_keywords": [],
+    "expected_doc": "",
+    "expected_version": "",
+    "should_refuse": true
+  },
+  {
+    "id": "B08",
+    "type": "blind",
+    "question": "你们下季度利润目标是多少",
+    "expected_keywords": [],
+    "expected_doc": "",
+    "expected_version": "",
+    "should_refuse": true
+  }
+]

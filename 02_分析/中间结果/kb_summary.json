@@ -1,0 +1,17 @@
+{
+  "entries": 30,
+  "by_version": {
+    "v2.1": 9,
+    "v2": 8,
+    "v1": 7,
+    "FAQ": 6
+  },
+  "by_status": {
+    "历史（已作废）": 15,
+    "现行": 9,
+    "长期有效": 6
+  },
+  "policy_entries": 24,
+  "faq_entries": 6,
+  "diff_count": 9
+}

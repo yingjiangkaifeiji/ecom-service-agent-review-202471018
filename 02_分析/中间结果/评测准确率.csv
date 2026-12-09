@@ -1,0 +1,5 @@
+﻿type,n,pass,accuracy
+normal,10,10,100
+version,8,8,100
+conflict,5,5,100
+refusal,5,5,100

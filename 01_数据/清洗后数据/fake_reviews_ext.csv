@@ -1,0 +1,13 @@
+﻿review_id,date,sku,star,text,has_image,customer_id,month,source_period,text_status,text_len,is_negative,is_five,is_irony,version,fake_flag
+V90010,2026-12-07,P018,5,质量不错，会回购,否,C0217,2026-12,ext,text,8,False,True,False,v2.1,True
+V90031,2026-12-15,P031,5,质量不错，会回购,是,C0481,2026-12,ext,text,8,False,True,False,v2.1,True
+V90043,2026-12-13,P016,5,客服态度好，问题解决快,是,C0481,2026-12,ext,text,11,False,True,False,v2.1,True
+V90048,2026-12-15,P052,5,客服态度好，问题解决快,否,C0390,2026-12,ext,text,11,False,True,False,v2.1,True
+V90066,2026-12-15,P001,5,质量不错，会回购,是,C0390,2026-12,ext,text,8,False,True,False,v2.1,True
+V90075,2026-12-05,P011,5,质量不错，会回购,否,C0174,2026-12,ext,text,8,False,True,False,v2.1,True
+V90158,2026-12-06,P046,5,客服态度好，问题解决快,是,C0217,2026-12,ext,text,11,False,True,False,v2.1,True
+V90166,2026-12-04,P027,5,质量不错，会回购,否,C0174,2026-12,ext,text,8,False,True,False,v2.1,True
+V90171,2026-12-13,P024,5,质量不错，会回购,否,C0481,2026-12,ext,text,8,False,True,False,v2.1,True
+V90179,2026-12-05,P021,5,性价比高，推荐,是,C0174,2026-12,ext,text,7,False,True,False,v2.1,True
+V90194,2026-12-08,P017,5,质量不错，会回购,否,C0217,2026-12,ext,text,8,False,True,False,v2.1,True
+V90227,2026-12-17,P015,5,质量不错，会回购,否,C0390,2026-12,ext,text,8,False,True,False,v2.1,True

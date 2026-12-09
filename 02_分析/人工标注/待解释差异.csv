@@ -1,0 +1,3 @@
+﻿sample_no,review_id,date,star,sku,has_image,text,literal_sentiment,primary_label,secondary_label,is_irony,evidence,assistant_label,match,manual_note
+5,V02221,2026-05-06,2,P043,是,尺码偏小，换货麻烦,字面负面,描述偏差,退换流程,否,尺码偏小，换货麻烦,退换流程,不一致,二次复核：主诉是尺码信息不准
+15,V02296,2026-05-19,1,P018,否,尺码偏小，换货麻烦,字面负面,描述偏差,退换流程,否,尺码偏小，换货麻烦,退换流程,不一致,二次复核：主诉是尺码信息不准

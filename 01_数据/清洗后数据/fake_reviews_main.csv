@@ -1,0 +1,9 @@
+﻿review_id,date,sku,star,text,has_image,customer_id,month,source_period,text_status,text_len,is_negative,is_five,is_irony,version,fake_flag
+V03583,2026-08-12,P007,5,很好很好,否,C0099,2026-08,main,text,4,False,True,False,v2,True
+V03584,2026-08-12,P007,5,很好很好,否,C0099,2026-08,main,text,4,False,True,False,v2,True
+V03585,2026-08-12,P007,5,很好很好,否,C0099,2026-08,main,text,4,False,True,False,v2,True
+V03586,2026-08-12,P007,5,很好很好,否,C0099,2026-08,main,text,4,False,True,False,v2,True
+V03587,2026-08-12,P007,5,很好很好,否,C0099,2026-08,main,text,4,False,True,False,v2,True
+V03588,2026-08-12,P007,5,很好很好,否,C0099,2026-08,main,text,4,False,True,False,v2,True
+V03589,2026-08-12,P007,5,很好很好,否,C0099,2026-08,main,text,4,False,True,False,v2,True
+V03590,2026-08-12,P007,5,很好很好,否,C0099,2026-08,main,text,4,False,True,False,v2,True

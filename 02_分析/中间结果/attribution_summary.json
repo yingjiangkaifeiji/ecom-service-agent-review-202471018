@@ -1,0 +1,67 @@
+{
+  "labels": [
+    "质量与破损",
+    "履约时效",
+    "服务响应",
+    "描述偏差",
+    "退换流程",
+    "证据不足"
+  ],
+  "main_negative_rows": 1466,
+  "main_distribution": {
+    "质量与破损": 282,
+    "履约时效": 343,
+    "服务响应": 362,
+    "描述偏差": 199,
+    "退换流程": 162,
+    "证据不足": 118
+  },
+  "main_share_pct": {
+    "质量与破损": 19.24,
+    "履约时效": 23.4,
+    "服务响应": 24.69,
+    "描述偏差": 13.57,
+    "退换流程": 11.05,
+    "证据不足": 8.05
+  },
+  "ext_negative_rows": 175,
+  "ext_distribution": {
+    "质量与破损": 63,
+    "履约时效": 41,
+    "服务响应": 34,
+    "描述偏差": 26,
+    "退换流程": 0,
+    "证据不足": 11
+  },
+  "ext_share_pct": {
+    "质量与破损": 36.0,
+    "履约时效": 23.43,
+    "服务响应": 19.43,
+    "描述偏差": 14.86,
+    "退换流程": 0.0,
+    "证据不足": 6.29
+  },
+  "irony_main_total": 624,
+  "irony_main_negative": 505,
+  "irony_negative_share_pct": 80.93,
+  "irony_star_counts": {
+    "1": 374,
+    "2": 131,
+    "3": 119
+  },
+  "irony_ext_total": 74,
+  "irony_ext_negative": 74,
+  "image_quality_pct": 19.67,
+  "noimage_quality_pct": 19.06,
+  "image_quality_gap_pp": 0.62,
+  "v1_first_breach_pct": 13.81,
+  "v2_first_breach_pct": 12.81,
+  "v1_after_sales_share_pct": 14.6,
+  "v2_after_sales_share_pct": 16.12,
+  "v1_escalation_pct": 19.4,
+  "v2_escalation_pct": 16.12,
+  "v1_csat": 3.001,
+  "v2_csat": 3.037,
+  "empty_negative_rows": 118,
+  "empty_text_rows": 287
+}

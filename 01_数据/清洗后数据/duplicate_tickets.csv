@@ -1,0 +1,7 @@
+﻿ticket_id,create_date,channel,issue_type,first_response_h,resolve_h,sla_hours,sla_breach,escalated,csat,month,version,first_breach,resolve_breach,sla_label_match_resolve,csat_missing
+T00001,2025-06-01,在线客服,价格,4.1,25.8,8,是,否,,2025-06,v1,False,True,True,True
+T00001,2025-06-01,在线客服,价格,4.1,25.8,8,是,否,,2025-06,v1,False,True,True,True
+T00002,2025-06-01,电话,服务态度,3.8,1.1,4,否,否,,2025-06,v1,False,False,True,True
+T00002,2025-06-01,电话,服务态度,3.8,1.1,4,否,否,,2025-06,v1,False,False,True,True
+T00003,2025-06-01,电话,功能,4.2,45.7,24,是,否,5.0,2025-06,v1,False,True,True,False
+T00003,2025-06-01,电话,功能,4.2,45.7,24,是,否,5.0,2025-06,v1,False,True,True,False

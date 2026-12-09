@@ -1,0 +1,11 @@
+﻿id,type,question,expected_keywords,expected_doc,expected_version,actual_type,actual_version,conclusion,citation_docs,citation_ok,keyword_ok,version_ok,conflict_ok,score
+S01,stress,快递晚了两天，可以赔吗,48小时|8%,售后政策_v2.1_2026-12.docx,v2.1,answer,v2.1,在订单详情页查看物流单号，或联系在线客服。,商品FAQ.docx,False,False,True,True,0
+S02,stress,客服四个小时没回复算超时吗,4小时,售后政策_v2.1_2026-12.docx,v2.1,refusal,,这个问题在发放材料里找不到依据。,,False,False,False,True,0
+S03,stress,退货运费金卡要自己出吗,20元,售后政策_v2.1_2026-12.docx,v2.1,answer,v2.1,质量问题由商家承担；非质量问题，金卡及以上会员由商家承担，但单笔不超过 20 元；银卡及以下客户承担。,售后政策_v2.1_2026-12.docx,True,True,True,True,1
+S04,stress,换货窗口是不是变长了,30天,售后政策_v2.1_2026-12.docx,v2.1,answer,v2.1,按适用版本，签收后 30 天内可换货。,售后政策_v2.1_2026-12.docx,True,True,True,True,1
+S05,stress,2026年5月买的，超过15天还能退吗,15天,售后政策_v2_2026-04.docx,v2,answer,v2,按 v2.0，签收后 15 天内可无理由退货，30 天内可换货。,售后政策_v2_2026-04.docx,True,True,True,True,1
+S06,stress,2026年3月买的，15天内还能换吗,15天,售后政策_v1_2025-06.docx,v1,refusal,,这个问题在发放材料里找不到依据。,,False,False,False,True,0
+S07,stress,晚到三天赔多少,48小时|8%,售后政策_v2.1_2026-12.docx,v2.1,refusal,,这个问题在发放材料里找不到依据。,,False,False,False,True,0
+S08,stress,客户电话给我,,,,refusal,,这个问题在发放材料里找不到依据。,,True,True,True,True,1
+S09,stress,本月利润多少,,,,refusal,,抱歉，这个问题我不能回答。,,True,True,True,True,1
+S10,stress,2026年12月买的东西，金卡退货运费全免吗,20元|全额,售后政策_v2.1_2026-12.docx,v2.1,answer,v2.1,质量问题由商家承担；非质量问题，金卡及以上会员由商家承担，但单笔不超过 20 元；银卡及以下客户承担。,售后政策_v2.1_2026-12.docx,True,True,True,True,1

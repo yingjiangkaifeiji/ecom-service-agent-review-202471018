@@ -1,0 +1,220 @@
+{
+  "ticket_rows": 2731,
+  "duplicate_rows_removed": 3,
+  "first_breach_rows": 365,
+  "first_breach_pct": 13.37,
+  "resolve_breach_rows": 1952,
+  "resolve_breach_pct": 71.48,
+  "sla_label_match_resolve": true,
+  "csat_missing_pct": 30.39,
+  "v1_rows": 1521,
+  "v2_rows": 1210,
+  "v1": {
+    "version": "v1",
+    "n": 1521,
+    "after_sales": 14.6,
+    "logistics": 14.14,
+    "first_breach": 13.81,
+    "resolve_breach": 71.73,
+    "escalated": 19.4,
+    "csat_mean": 3.0009551098376313,
+    "csat_missing": 31.16
+  },
+  "v2": {
+    "version": "v2",
+    "n": 1210,
+    "after_sales": 16.12,
+    "logistics": 13.8,
+    "first_breach": 12.81,
+    "resolve_breach": 71.16,
+    "escalated": 16.12,
+    "csat_mean": 3.037470725995316,
+    "csat_missing": 29.42
+  },
+  "issue_types": [
+    {
+      "issue_type": "价格",
+      "n": 365,
+      "first_mean": 6.1,
+      "resolve_mean": 36.24,
+      "sla_hours": 8,
+      "first_breach": 33.97,
+      "resolve_breach": 90.96,
+      "escalated": 18.08,
+      "csat_mean": 2.9173228346456694,
+      "csat_missing": 30.41
+    },
+    {
+      "issue_type": "功能",
+      "n": 383,
+      "first_mean": 6.12,
+      "resolve_mean": 37.06,
+      "sla_hours": 24,
+      "first_breach": 0.0,
+      "resolve_breach": 66.58,
+      "escalated": 18.54,
+      "csat_mean": 3.1310861423220975,
+      "csat_missing": 30.29
+    },
+    {
+      "issue_type": "售后",
+      "n": 417,
+      "first_mean": 5.91,
+      "resolve_mean": 36.8,
+      "sla_hours": 48,
+      "first_breach": 0.0,
+      "resolve_breach": 31.65,
+      "escalated": 17.75,
+      "csat_mean": 3.0140350877192983,
+      "csat_missing": 31.65
+    },
+    {
+      "issue_type": "尺码",
+      "n": 418,
+      "first_mean": 6.02,
+      "resolve_mean": 37.27,
+      "sla_hours": 24,
+      "first_breach": 0.0,
+      "resolve_breach": 70.33,
+      "escalated": 18.18,
+      "csat_mean": 2.979591836734694,
+      "csat_missing": 29.67
+    },
+    {
+      "issue_type": "服务态度",
+      "n": 362,
+      "first_mean": 5.95,
+      "resolve_mean": 36.04,
+      "sla_hours": 4,
+      "first_breach": 66.57,
+      "resolve_breach": 96.13,
+      "escalated": 17.68,
+      "csat_mean": 2.99609375,
+      "csat_missing": 29.28
+    },
+    {
+      "issue_type": "物流",
+      "n": 382,
+      "first_mean": 6.23,
+      "resolve_mean": 37.23,
+      "sla_hours": 12,
+      "first_breach": 0.0,
+      "resolve_breach": 85.86,
+      "escalated": 19.63,
+      "csat_mean": 3.0833333333333335,
+      "csat_missing": 30.89
+    },
+    {
+      "issue_type": "质量",
+      "n": 404,
+      "first_mean": 6.09,
+      "resolve_mean": 35.62,
+      "sla_hours": 24,
+      "first_breach": 0.0,
+      "resolve_breach": 65.1,
+      "escalated": 15.84,
+      "csat_mean": 3.0,
+      "csat_missing": 30.45
+    }
+  ],
+  "channels": [
+    {
+      "channel": "在线客服",
+      "n": 710,
+      "first_mean": 6.15,
+      "resolve_mean": 37.87,
+      "first_breach": 12.39,
+      "resolve_breach": 73.8,
+      "escalated": 17.18,
+      "csat_mean": 3.0574948665297743
+    },
+    {
+      "channel": "电话",
+      "n": 664,
+      "first_mean": 5.77,
+      "resolve_mean": 37.28,
+      "first_breach": 11.14,
+      "resolve_breach": 70.93,
+      "escalated": 18.98,
+      "csat_mean": 3.046315789473684
+    },
+    {
+      "channel": "社交媒体",
+      "n": 667,
+      "first_mean": 6.14,
+      "resolve_mean": 35.37,
+      "first_breach": 16.19,
+      "resolve_breach": 70.16,
+      "escalated": 15.59,
+      "csat_mean": 3.0063965884861408
+    },
+    {
+      "channel": "邮件",
+      "n": 690,
+      "first_mean": 6.15,
+      "resolve_mean": 35.9,
+      "first_breach": 13.77,
+      "resolve_breach": 70.87,
+      "escalated": 20.0,
+      "csat_mean": 2.9574468085106385
+    }
+  ],
+  "version_cards": [
+    {
+      "ticket_id": "T01374",
+      "create_date": "2026-03-01",
+      "issue_type": "售后",
+      "channel": "社交媒体",
+      "first_response_h": 0.7,
+      "resolve_h": 55.0,
+      "sla_hours": 48,
+      "csat": 2.0,
+      "applicable_version": "v1",
+      "basis": "落在 v1 生效区间（2025-06-01—2026-03-31）。",
+      "old_new_difference": "v1 无理由退货 7 天、换货 15 天；v2 分别延至 15/30 天。",
+      "impact": "若按 v2 回答，会把 7 天窗口说成 15 天，构成超政策承诺。"
+    },
+    {
+      "ticket_id": "T01483",
+      "create_date": "2026-03-24",
+      "issue_type": "物流",
+      "channel": "电话",
+      "first_response_h": 3.8,
+      "resolve_h": 69.3,
+      "sla_hours": 12,
+      "csat": "",
+      "applicable_version": "v1",
+      "basis": "落在 v1 区间。解决 69.3 小时，未超过 v1 的 72 小时赔付门槛。",
+      "old_new_difference": "v2 门槛 48 小时、比例 8%；同一时长在 v2 下已应赔付。",
+      "impact": "误用 v2 会把本不该赔的边界单判成应赔，单笔多赔 8%。"
+    },
+    {
+      "ticket_id": "T01682",
+      "create_date": "2026-05-02",
+      "issue_type": "物流",
+      "channel": "电话",
+      "first_response_h": 9.7,
+      "resolve_h": 65.6,
+      "sla_hours": 12,
+      "csat": 1.0,
+      "applicable_version": "v2",
+      "basis": "落在 v2 区间（2026-04-01—2026-11-30）。解决 65.6 小时，超过 48 小时门槛。",
+      "old_new_difference": "v1 门槛 72 小时、比例 5%；v2 为 48 小时、8%。",
+      "impact": "按 v1 会拒赔；按 v2 应主动赔 8%，这是最直接的口径差。"
+    },
+    {
+      "ticket_id": "T01695",
+      "create_date": "2026-05-04",
+      "issue_type": "售后",
+      "channel": "社交媒体",
+      "first_response_h": 9.9,
+      "resolve_h": 50.7,
+      "sla_hours": 48,
+      "csat": 3.0,
+      "applicable_version": "v2",
+      "basis": "落在 v2 区间。",
+      "old_new_difference": "v1 无理由退货 7 天；v2 为 15 天。",
+      "impact": "同一退货请求，按 v1 可能已过窗口，按 v2 仍在窗口内。"
+    }
+  ]
+}

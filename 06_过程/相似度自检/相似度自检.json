@@ -1,0 +1,58 @@
+{
+  "202471007 韩晓妍（同题 H）": {
+    "report": "202471007-韩晓妍-题目H-实训报告.pdf",
+    "report_coverage_ours": 20.2,
+    "report_coverage_theirs": 20.45,
+    "report_jaccard": 11.31,
+    "max_para_coverage": 36.17,
+    "max_para_index": 28,
+    "max_para_excerpt": "5 月 2 日适用新版；\n                                                         65.6 小时已超过",
+    "code_max_coverage": 18.05,
+    "code_our_file": "02_分析/计算脚本/09_code_shots.py",
+    "code_other_file": "计算脚本/14_code_shots.py",
+    "summary_coverage_ours": 8.73
+  },
+  "202471017 苗雨萌（题目 G）": {
+    "report": "202471017-苗雨萌-题目G-实训报告.pdf",
+    "report_coverage_ours": 4.07,
+    "report_coverage_theirs": 3.9,
+    "report_jaccard": 2.03,
+    "max_para_coverage": 17.48,
+    "max_para_index": 35,
+    "max_para_excerpt": "图表全部由 matplotlib 3.11 生成，使用 Noto Sans CJK SC 解决中文，关闭\nunicode_minus 避免负号乱码；统一配色为深",
+    "code_max_coverage": 23.9,
+    "code_our_file": "02_分析/计算脚本/09_code_shots.py",
+    "code_other_file": "计算脚本/11_code_shots.py",
+    "summary_coverage_ours": 2.91
+  },
+  "202471019 彭文茜（题目 G）": {
+    "report": "202471019-彭文茜-题目G-分析报告.pdf",
+    "report_coverage_ours": 4.49,
+    "report_coverage_theirs": 3.5,
+    "report_jaccard": 2.01,
+    "max_para_coverage": 19.58,
+    "max_para_index": 35,
+    "max_para_excerpt": "图表全部由 matplotlib 3.11 生成，使用 Noto Sans CJK SC 解决中文，关闭\nunicode_minus 避免负号乱码；统一配色为深",
+    "code_max_coverage": 15.17,
+    "code_our_file": "02_分析/计算脚本/08_build_agent.py",
+    "code_other_file": "计算脚本/06_app.py",
+    "summary_coverage_ours": 1.21
+  },
+  "202471019 旧版模拟数据": {
+    "report": "202471019-彭文茜-题目G-实训报告.pdf",
+    "report_coverage_ours": 3.22,
+    "report_coverage_theirs": 3.48,
+    "report_jaccard": 1.7,
+    "max_para_coverage": 15.45,
+    "max_para_index": 7,
+    "max_para_excerpt": "实现上用 Python 做数据准备、归因、工单指标和知识库，用 matplotlib 出图，用\npython-docx 生成报告；助手是一个不联网的单文件 HT",
+    "code_max_coverage": 13.45,
+    "code_our_file": "02_分析/计算脚本/08_build_agent.py",
+    "code_other_file": "计算脚本/06_app.py",
+    "summary_coverage_ours": 1.82
+  },
+  "202471002 毕鑫宇": {
+    "found_files": [],
+    "note": "未找到可比提交文件，无法量化；未将其作为已比对项。"
+  }
+}

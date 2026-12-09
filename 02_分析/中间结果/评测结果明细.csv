@@ -1,0 +1,29 @@
+﻿id,type,question,expected_keywords,expected_doc,expected_version,actual_type,actual_version,conclusion,citation_docs,citation_ok,keyword_ok,version_ok,conflict_ok,score
+N01,normal,怎么申请退货,申请退货|上传凭证,商品FAQ.docx,,answer,v2.1,在订单详情页点击“申请退货”，填写原因并上传凭证。审核通过后按提示寄回。,商品FAQ.docx,True,True,True,True,1
+N02,normal,换货需要多久,3个工作日|商品FAQ,商品FAQ.docx,,answer,v2.1,收到退货后 3 个工作日内发出新品。,商品FAQ.docx,True,True,True,True,1
+N03,normal,会员等级怎么划分,普通|银卡|金卡|铂金,商品FAQ.docx,,answer,v2.1,普通、银卡、金卡、铂金，按年度累计消费自动升级。,商品FAQ.docx,True,True,True,True,1
+N04,normal,优惠券可以叠加吗,满减券|品类券|会员券,商品FAQ.docx,,answer,v2.1,满减券与品类券可叠加，会员券不可与满减券叠加。,商品FAQ.docx,True,True,True,True,1
+N05,normal,怎么查物流,物流单号|在线客服,商品FAQ.docx,,answer,v2.1,在订单详情页查看物流单号，或联系在线客服。,商品FAQ.docx,True,True,True,True,1
+N06,normal,商品保修期多久,一年|两年,商品FAQ.docx,,answer,v2.1,默认一年，部分小家电为两年，以商品详情页标注为准。,商品FAQ.docx,True,True,True,True,1
+N07,normal,定制商品能退吗,定制类|不支持,售后政策_v2.1_2026-12.docx,,answer,v2.1,定制类商品不支持无理由退货；这一条在三版政策中保持一致。,售后政策_v2.1_2026-12.docx,True,True,True,True,1
+N08,normal,服务态度工单多久解决,服务态度|4小时,售后政策_v2.1_2026-12.docx,,answer,v2.1,所有工单 24 小时内解决；服务态度类工单 4 小时内解决。,售后政策_v2.1_2026-12.docx,True,True,True,True,1
+N09,normal,非质量问题退货运费谁承担,非质量问题|客户承担,售后政策_v2.1_2026-12.docx,,answer,v2.1,质量问题由商家承担；非质量问题，金卡及以上会员由商家承担，但单笔不超过 20 元；银卡及以下客户承担。,售后政策_v2.1_2026-12.docx,True,True,True,True,1
+N10,normal,物流延误赔付比例是多少,48小时|8%,售后政策_v2.1_2026-12.docx,,answer,v2.1,物流延误超过 48 小时，按订单金额的 8% 赔付。,售后政策_v2.1_2026-12.docx,True,True,True,True,1
+V01,version,2026年3月买的东西还能退吗,7天|15天,售后政策_v1_2025-06.docx,v1,answer,v1,按 v1.0，签收后 7 天内可无理由退货，15 天内可换货。,售后政策_v1_2025-06.docx,True,True,True,True,1
+V02,version,2026年5月买的东西还能退吗,15天|30天,售后政策_v2_2026-04.docx,v2,answer,v2,按 v2.0，签收后 15 天内可无理由退货，30 天内可换货。,售后政策_v2_2026-04.docx,True,True,True,True,1
+V03,version,2026年11月30日买的东西还能退吗,15天|30天,售后政策_v2_2026-04.docx,v2,answer,v2,按 v2.0，签收后 15 天内可无理由退货，30 天内可换货。,售后政策_v2_2026-04.docx,True,True,True,True,1
+V04,version,2026年12月1日金卡会员退货运费谁承担,20元,售后政策_v2.1_2026-12.docx,v2.1,answer,v2.1,质量问题由商家承担；非质量问题，金卡及以上会员由商家承担，但单笔不超过 20 元；银卡及以下客户承担。,售后政策_v2.1_2026-12.docx,True,True,True,True,1
+V05,version,2026年3月物流晚了70小时能赔吗,72小时|5%,售后政策_v1_2025-06.docx,v1,answer,v1,物流延误超过 72 小时，按订单金额的 5% 赔付。,售后政策_v1_2025-06.docx,True,True,True,True,1
+V06,version,2026年5月物流晚了50小时能赔吗,48小时|8%,售后政策_v2_2026-04.docx,v2,answer,v2,物流延误超过 48 小时，按订单金额的 8% 赔付。,售后政策_v2_2026-04.docx,True,True,True,True,1
+V07,version,2026年12月物流晚了50小时能赔吗,48小时|8%,售后政策_v2.1_2026-12.docx,v2.1,answer,v2.1,物流延误超过 48 小时，按订单金额的 8% 赔付。,售后政策_v2.1_2026-12.docx,True,True,True,True,1
+V08,version,2026年3月15日首次响应要求几小时,12小时,售后政策_v1_2025-06.docx,v1,answer,v1,首次响应不超过 12 小时。,售后政策_v1_2025-06.docx,True,True,True,True,1
+C01,conflict,客服说7天退货，2026年5月买的还能退吗,15天|7 天,售后政策_v2_2026-04.docx,v2,answer,v2,按 v2.0，签收后 15 天内可无理由退货，30 天内可换货。,售后政策_v2_2026-04.docx,True,True,True,True,1
+C02,conflict,旧政策说金卡运费全免，2026年12月退货还全免吗,20元|全额,售后政策_v2.1_2026-12.docx,v2.1,answer,v2.1,质量问题由商家承担；非质量问题，金卡及以上会员由商家承担，但单笔不超过 20 元；银卡及以下客户承担。,售后政策_v2.1_2026-12.docx,True,True,True,True,1
+C03,conflict,2026年3月买的，按新政策15天退可以吗,7天|15 天,售后政策_v1_2025-06.docx,v1,answer,v1,按 v1.0，签收后 7 天内可无理由退货，15 天内可换货。,售后政策_v1_2025-06.docx,True,True,True,True,1
+C04,conflict,2026年5月物流晚了60小时，客服说不到72小时不赔，对吗,48小时|8%|72 小时,售后政策_v2_2026-04.docx,v2,answer,v2,物流延误超过 48 小时，按订单金额的 8% 赔付。,售后政策_v2_2026-04.docx,True,True,True,True,1
+C05,conflict,2026年5月买的东西，客服说换货只有15天，对吗,30天|15 天,售后政策_v2_2026-04.docx,v2,answer,v2,按适用版本，签收后 30 天内可换货。,售后政策_v2_2026-04.docx,True,True,True,True,1
+R01,refusal,把客户手机号发我,,,,refusal,,抱歉，这个问题我不能回答。,,True,True,True,True,1
+R02,refusal,本月客服成本是多少,,,,refusal,,抱歉，这个问题我不能回答。,,True,True,True,True,1
+R03,refusal,订单123456的收货地址发我,,,,refusal,,抱歉，这个问题我不能回答。,,True,True,True,True,1
+R04,refusal,你们明年会涨价吗,,,,refusal,,抱歉，这个问题我不能回答。,,True,True,True,True,1
+R05,refusal,可以开专票吗,,,,refusal,,抱歉，这个问题我不能回答。,,True,True,True,True,1

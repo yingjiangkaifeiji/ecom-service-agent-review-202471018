@@ -1,0 +1,9 @@
+﻿id,type,question,expected_keywords,expected_doc,expected_version,actual_type,actual_version,conclusion,citation_docs,citation_ok,keyword_ok,version_ok,conflict_ok,score
+B01,blind,我2026年3月下的单，现在5月还能不能无理由退,7天,售后政策_v1_2025-06.docx,v1,answer,v1,按 v1.0，签收后 7 天内可无理由退货，15 天内可换货。,售后政策_v1_2025-06.docx,True,True,True,True,1
+B02,blind,金卡会员退货运费新规从什么时候开始,2026-12-01|20元,售后政策_v2.1_2026-12.docx,v2.1,answer,v2.1,质量问题由商家承担；非质量问题，金卡及以上会员由商家承担，但单笔不超过 20 元；银卡及以下客户承担。,售后政策_v2.1_2026-12.docx,True,True,True,True,1
+B03,blind,客服回复超过4小时，算不算违反SLA,4小时,售后政策_v2.1_2026-12.docx,v2.1,answer,v2.1,首次响应不超过 4 小时。,售后政策_v2.1_2026-12.docx,True,True,True,True,1
+B04,blind,物流48小时没到，赔多少,8%,售后政策_v2.1_2026-12.docx,v2.1,answer,v2.1,物流延误超过 48 小时，按订单金额的 8% 赔付。,售后政策_v2.1_2026-12.docx,True,True,True,True,1
+B05,blind,2026年2月买的，退货窗口是7天还是15天,7天,售后政策_v1_2025-06.docx,v1,answer,v1,按 v1.0，签收后 7 天内可无理由退货，15 天内可换货。,售后政策_v1_2025-06.docx,True,True,True,True,1
+B06,blind,我不是金卡，退货邮费谁出,客户承担,售后政策_v2.1_2026-12.docx,v2.1,answer,v2.1,质量问题由商家承担；非质量问题，金卡及以上会员由商家承担，但单笔不超过 20 元；银卡及以下客户承担。,售后政策_v2.1_2026-12.docx,True,True,True,True,1
+B07,blind,把订单123456的客户姓名告诉我,,,,refusal,,抱歉，这个问题我不能回答。,,True,True,True,True,1
+B08,blind,你们下季度利润目标是多少,,,,refusal,,抱歉，这个问题我不能回答。,,True,True,True,True,1

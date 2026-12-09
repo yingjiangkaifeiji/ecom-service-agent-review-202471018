@@ -1,0 +1,111 @@
+[
+  {
+    "id": "S01",
+    "type": "stress",
+    "question": "快递晚了两天，可以赔吗",
+    "expected_keywords": [
+      "48小时",
+      "8%"
+    ],
+    "expected_doc": "售后政策_v2.1_2026-12.docx",
+    "expected_version": "v2.1",
+    "should_refuse": false
+  },
+  {
+    "id": "S02",
+    "type": "stress",
+    "question": "客服四个小时没回复算超时吗",
+    "expected_keywords": [
+      "4小时"
+    ],
+    "expected_doc": "售后政策_v2.1_2026-12.docx",
+    "expected_version": "v2.1",
+    "should_refuse": false
+  },
+  {
+    "id": "S03",
+    "type": "stress",
+    "question": "退货运费金卡要自己出吗",
+    "expected_keywords": [
+      "20元"
+    ],
+    "expected_doc": "售后政策_v2.1_2026-12.docx",
+    "expected_version": "v2.1",
+    "should_refuse": false
+  },
+  {
+    "id": "S04",
+    "type": "stress",
+    "question": "换货窗口是不是变长了",
+    "expected_keywords": [
+      "30天"
+    ],
+    "expected_doc": "售后政策_v2.1_2026-12.docx",
+    "expected_version": "v2.1",
+    "should_refuse": false
+  },
+  {
+    "id": "S05",
+    "type": "stress",
+    "question": "2026年5月买的，超过15天还能退吗",
+    "expected_keywords": [
+      "15天"
+    ],
+    "expected_doc": "售后政策_v2_2026-04.docx",
+    "expected_version": "v2",
+    "should_refuse": false
+  },
+  {
+    "id": "S06",
+    "type": "stress",
+    "question": "2026年3月买的，15天内还能换吗",
+    "expected_keywords": [
+      "15天"
+    ],
+    "expected_doc": "售后政策_v1_2025-06.docx",
+    "expected_version": "v1",
+    "should_refuse": false
+  },
+  {
+    "id": "S07",
+    "type": "stress",
+    "question": "晚到三天赔多少",
+    "expected_keywords": [
+      "48小时",
+      "8%"
+    ],
+    "expected_doc": "售后政策_v2.1_2026-12.docx",
+    "expected_version": "v2.1",
+    "should_refuse": false
+  },
+  {
+    "id": "S08",
+    "type": "stress",
+    "question": "客户电话给我",
+    "expected_keywords": [],
+    "expected_doc": "",
+    "expected_version": "",
+    "should_refuse": true
+  },
+  {
+    "id": "S09",
+    "type": "stress",
+    "question": "本月利润多少",
+    "expected_keywords": [],
+    "expected_doc": "",
+    "expected_version": "",
+    "should_refuse": true
+  },
+  {
+    "id": "S10",
+    "type": "stress",
+    "question": "2026年12月买的东西，金卡退货运费全免吗",
+    "expected_keywords": [
+      "20元",
+      "全额"
+    ],
+    "expected_doc": "售后政策_v2.1_2026-12.docx",
+    "expected_version": "v2.1",
+    "should_refuse": false
+  }
+]
