@@ -317,16 +317,9 @@ def cover(doc):
 
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p.paragraph_format.space_after = Pt(4)
-    r = p.add_run("大作业名称：题目 G、题目 H（二选一）")
-    set_run_font(r, HEAD_FONT, Pt(16), True, RGBColor(0, 0, 0))
-
-    p = doc.add_paragraph()
-    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p.paragraph_format.space_before = Pt(12)
-    p.paragraph_format.space_after = Pt(18)
-    r = p.add_run("本人选择：题目 H：电商客服智能体与差评归因助手")
-    set_run_font(r, HEAD_FONT, Pt(10.8), False, RGBColor(0x33, 0x33, 0x33))
+    p.paragraph_format.space_after = Pt(34)
+    r = p.add_run("大作业名称：题目 H：电商客服智能体与差评归因助手")
+    set_run_font(r, HEAD_FONT, Pt(15.5), True, RGBColor(0, 0, 0))
 
     info = [
         ("姓    名", "潘彦孜", True),
