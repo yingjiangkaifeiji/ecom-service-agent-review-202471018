@@ -12,7 +12,7 @@ from pathlib import Path
 import pandas as pd
 from docx import Document
 from docx.enum.section import WD_SECTION
-from docx.enum.table import WD_ALIGN_VERTICAL
+from docx.enum.table import WD_ALIGN_VERTICAL, WD_ROW_HEIGHT_RULE
 from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_TAB_ALIGNMENT, WD_TAB_LEADER
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
@@ -304,107 +304,136 @@ def setup(doc):
 def cover(doc):
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p.paragraph_format.space_before = Pt(10)
-    p.paragraph_format.space_after = Pt(8)
-    p.add_run().add_picture(str(REPORT / "素材_校名.png"), width=Cm(12.8))
+    p.paragraph_format.space_before = Pt(8)
+    p.paragraph_format.space_after = Pt(6)
+    p.add_run().add_picture(str(REPORT / "素材_校名.png"), width=Cm(11.6))
 
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p.paragraph_format.space_before = Pt(18)
+    p.paragraph_format.space_before = Pt(16)
     p.paragraph_format.space_after = Pt(10)
     r = p.add_run("2026—2027 学年（1）学期")
     set_run_font(r, HEAD_FONT, Pt(16), True, RGBColor(0, 0, 0))
 
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p.paragraph_format.space_after = Pt(16)
-    r = p.add_run("大作业名称：题目 H：电商客服智能体与差评归因助手")
+    p.paragraph_format.space_after = Pt(4)
+    r = p.add_run("大作业名称：题目 G、题目 H（二选一）")
     set_run_font(r, HEAD_FONT, Pt(16), True, RGBColor(0, 0, 0))
 
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.paragraph_format.space_before = Pt(12)
+    p.paragraph_format.space_after = Pt(18)
+    r = p.add_run("本人选择：题目 H：电商客服智能体与差评归因助手")
+    set_run_font(r, HEAD_FONT, Pt(10.8), False, RGBColor(0x33, 0x33, 0x33))
+
     info = [
-        ("姓    名", "潘彦孜"),
-        ("年    级", "24 级"),
-        ("专业班级", "24 级电商（商务智能方向）班"),
-        ("学    号", "202471018"),
-        ("指导教师", "孙智广"),
+        ("姓    名", "潘彦孜", True),
+        ("年    级", "24级", False),
+        ("专业班级", "24级电商（商务智能方向）班", False),
+        ("学    号", "202471018", True),
+        ("指导教师", "孙智广", True),
     ]
     table = doc.add_table(rows=len(info), cols=2)
     table.alignment = WD_ALIGN_PARAGRAPH.CENTER
     table.autofit = False
     no_borders(table)
-    for i, (k, v) in enumerate(info):
+    for i, (k, v, need_line) in enumerate(info):
         row = table.rows[i]
         row_no_split(row)
         c0, c1 = row.cells
-        c0.width = Cm(4.2)
-        c1.width = Cm(9.2)
+        c0.width = Cm(3.9)
+        c1.width = Cm(6.8)
         cell_margins(c0, 20, 20, 60, 30)
         cell_margins(c1, 20, 20, 30, 60)
         p0 = c0.paragraphs[0]
         p0.alignment = WD_ALIGN_PARAGRAPH.RIGHT
-        p0.paragraph_format.space_after = Pt(6)
+        p0.paragraph_format.space_after = Pt(5)
         r0 = p0.add_run(k + "：")
         set_run_font(r0, BODY_FONT, Pt(14), False, RGBColor(0, 0, 0))
         p1 = c1.paragraphs[0]
-        p1.paragraph_format.space_after = Pt(6)
+        p1.paragraph_format.space_after = Pt(5)
         r1 = p1.add_run(v)
         set_run_font(r1, BODY_FONT, Pt(14), False, RGBColor(0, 0, 0))
-        r1.underline = True
-        # bottom line for value cell
-        tcPr = c1._tc.get_or_add_tcPr()
-        borders = OxmlElement("w:tcBorders")
-        bottom = OxmlElement("w:bottom")
-        bottom.set(qn("w:val"), "single")
-        bottom.set(qn("w:sz"), "6")
-        bottom.set(qn("w:space"), "0")
-        bottom.set(qn("w:color"), "000000")
-        borders.append(bottom)
-        tcPr.append(borders)
+        if need_line:
+            tcPr = c1._tc.get_or_add_tcPr()
+            borders = OxmlElement("w:tcBorders")
+            bottom = OxmlElement("w:bottom")
+            bottom.set(qn("w:val"), "single")
+            bottom.set(qn("w:sz"), "6")
+            bottom.set(qn("w:space"), "0")
+            bottom.set(qn("w:color"), "000000")
+            borders.append(bottom)
+            tcPr.append(borders)
 
     p = doc.add_paragraph()
-    p.paragraph_format.space_before = Pt(14)
-    p.paragraph_format.space_after = Pt(4)
-    r = p.add_run("评分标准")
-    set_run_font(r, HEAD_FONT, Pt(11), True, RGBColor(0, 0, 0))
+    p.paragraph_format.space_before = Pt(12)
+    p.paragraph_format.space_after = Pt(0)
 
     grading = [
-        ("数据/文档预处理", "15", ""),
-        ("规则/口径设计", "15", ""),
-        ("应用实现与调优", "25", ""),
-        ("评测与分析", "20", ""),
-        ("报告结构与表达", "15", ""),
-        ("创新性与业务价值", "10", ""),
-        ("总分", "100", ""),
+        ("数据/文档预处理", "15"),
+        ("规则/口径设计", "15"),
+        ("应用实现与调优", "25"),
+        ("评测与分析", "20"),
+        ("报告结构与表达", "15"),
+        ("创新性与业务价值", "10"),
     ]
-    t = add_table(doc, ["评分标准", "各项标准满分", "学生得分"], grading, [9.4, 3.4, 3.2], font_size=9.2, header_fill=NAVY)
-    # total row bold
-    for cell in t.rows[-1].cells:
-        for p in cell.paragraphs:
-            for run in p.runs:
-                run.bold = True
+    cols = 4
+    t = doc.add_table(rows=1 + len(grading) + 1, cols=cols)
+    t.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    t.autofit = False
+    widths = [5.7, 3.1, 3.1, 3.9]
+    for i, w in enumerate(widths):
+        t.columns[i].width = Cm(w)
 
-    note = doc.add_table(rows=1, cols=2)
-    note.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    note.autofit = False
-    c0, c1 = note.rows[0].cells
-    c0.width = Cm(3.2)
-    c1.width = Cm(12.6)
-    for c in (c0, c1):
-        cell_border(c)
-        cell_margins(c, 40, 40, 80, 80)
-    p0 = c0.paragraphs[0]
-    p0.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    r0 = p0.add_run("备注")
-    set_run_font(r0, BODY_FONT, Pt(9), True)
-    p1 = c1.paragraphs[0]
-    r1 = p1.add_run("如有大段抄袭或雷同文章均为不合格")
-    set_run_font(r1, BODY_FONT, Pt(9), False, RGBColor(0x99, 0x33, 0x33))
+    def style_cell(cell, text, bold=False, size=10.2, color=RGBColor(0, 0, 0), height=None, width=None):
+        if width is not None:
+            cell.width = Cm(width)
+        if height is not None:
+            cell.height = Cm(height)
+        cell.vertical_alignment = WD_ALIGN_VERTICAL.CENTER
+        cell_margins(cell, 40, 40, 70, 70)
+        cell_border(cell, "000000", "6")
+        para = cell.paragraphs[0]
+        para.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        para.paragraph_format.space_after = Pt(0)
+        para.paragraph_format.line_spacing = 1.15
+        r = para.add_run(text)
+        set_run_font(r, BODY_FONT, Pt(size), bold, color)
+
+    headers = ["评分标准", "各项标准满分", "学生得分", "总分"]
+    for i, htxt in enumerate(headers):
+        style_cell(t.rows[0].cells[i], htxt, bold=True, size=10.8, height=0.9, width=widths[i])
+
+    for ri, (label, score) in enumerate(grading, start=1):
+        row = t.rows[ri]
+        row.height = Cm(0.95)
+        row.height_rule = WD_ROW_HEIGHT_RULE.AT_LEAST
+        style_cell(row.cells[0], label, bold=False, size=10.4, height=0.95, width=widths[0])
+        style_cell(row.cells[1], score, bold=False, size=10.4, height=0.95, width=widths[1])
+        style_cell(row.cells[2], "", bold=False, size=10.4, height=0.95, width=widths[2])
+        style_cell(row.cells[3], "", bold=False, size=10.4, height=0.95, width=widths[3])
+
+    remark = t.rows[-1]
+    remark.height = Cm(2.1)
+    remark.height_rule = WD_ROW_HEIGHT_RULE.AT_LEAST
+    style_cell(remark.cells[0], "备注", bold=False, size=10.4, height=2.1, width=widths[0])
+    style_cell(remark.cells[1], "如有大段抄袭\n或雷同文章均\n为不合格", bold=False, size=9.4, height=2.1, width=widths[1])
+    style_cell(remark.cells[2], "如有大段抄袭\n或雷同文章均\n为不合格", bold=False, size=9.4, height=2.1, width=widths[2])
+    style_cell(remark.cells[3], "", bold=False, size=9.4, height=2.1, width=widths[3])
+
+    # 总分列纵向合并，留空供教师填写
+    merged = t.cell(1, 3).merge(t.cell(7, 3))
+    merged.vertical_alignment = WD_ALIGN_VERTICAL.CENTER
+    cell_border(merged, "000000", "6")
+
     p = doc.add_paragraph()
     p.paragraph_format.space_before = Pt(3)
-    r = p.add_run("注：评分标准和各项标准满分仅供教师参考。")
-    set_run_font(r, BODY_FONT, Pt(8.5), False, GREY)
+    p.paragraph_format.space_after = Pt(0)
+    r = p.add_run("注：评分标准和各项标准满分仅供教师参考")
+    set_run_font(r, BODY_FONT, Pt(8.5), False, RGBColor(0, 0, 0))
     doc.add_page_break()
-
 
 def toc(doc):
     p = doc.add_paragraph()
