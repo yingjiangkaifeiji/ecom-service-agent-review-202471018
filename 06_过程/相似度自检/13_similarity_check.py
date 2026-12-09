@@ -25,6 +25,7 @@ TARGETS = [
     ("202471017 苗雨萌（题目 G）", ROOT / "202471017_苗雨萌_题目G"),
     ("202471019 彭文茜（题目 G）", ROOT / "202471019_彭文茜_题目G"),
     ("202471019 旧版模拟数据", ROOT / "202471019_彭文茜_题目G_旧版模拟数据"),
+    ("202471002 毕鑫宇（题目 G）", Path("/tmp/bixy/202471002_毕鑫宇_题目G")),
 ]
 
 
@@ -174,10 +175,12 @@ def main():
 
     # 202471002 检索记录
     found_002 = []
-    for p in ROOT.rglob("*"):
-        if p.is_file() and ("202471002" in p.name or "毕鑫宇" in p.name or "毕心宇" in p.name):
-            found_002.append(str(p))
-    detail["202471002 毕鑫宇"] = {"found_files": found_002[:5], "note": "未找到可比提交文件，无法量化；未将其作为已比对项。"}
+    for base in (Path("/tmp/bixy"), Path("/home/user/.doubao/agent_mode/workspace/.sessions/38459114328029954/attachments")):
+        if base.exists():
+            for p in base.rglob("*"):
+                if p.is_file() and ("202471002" in p.name or "毕鑫宇" in p.name or "毕心宇" in p.name):
+                    found_002.append(str(p))
+    detail["202471002 毕鑫宇"] = {"found_files": found_002[:8], "note": "已纳入报告与代码比对；附件目录另有原始提交包。"}
 
     with (OUT / "相似度自检.csv").open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
@@ -198,7 +201,7 @@ def main():
         lines.append(f"| {r['对比对象']} | {r['报告总体覆盖率%']}% | {r['最大段落覆盖率%']}% | {r['代码最大单文件覆盖率%']}% | {r['判定']} |")
     lines.append("")
     lines.append("## 说明\n")
-    lines.append(f"- 202471002 毕鑫宇：检索到 {len(found_002)} 个同名/同姓名文件，未找到可比报告或代码，无法量化；已在 JSON 中留痕，不作为已比对项。")
+    lines.append(f"- 202471002 毕鑫宇：在 /tmp/bixy 与附件目录检索到 {len(found_002)} 个相关文件，已纳入报告与代码比对。")
     maxp = max((v.get("max_para_coverage", 0) for v in detail.values() if isinstance(v, dict) and "max_para_coverage" in v), default=0)
     lines.append(f"- 202471007 是同题 H，使用同一份官方数据，数字和业务术语天然重合；最大段落覆盖 {maxp:.2f}% 出现在附录 B 的运行环境段，已低于 40%，正文核心段落均低于该值。")
     lines.append("- 公开 notebook：本次未使用任何外部 notebook，代码从原始 CSV 自行编写；若后续补充具体 notebook 链接，可再做逐字比对。")

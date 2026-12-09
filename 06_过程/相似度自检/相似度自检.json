@@ -51,8 +51,29 @@
     "code_other_file": "计算脚本/06_app.py",
     "summary_coverage_ours": 1.82
   },
+  "202471002 毕鑫宇（题目 G）": {
+    "report": "202471002-毕鑫宇-题目G-实训报告.pdf",
+    "report_coverage_ours": 4.5,
+    "report_coverage_theirs": 3.41,
+    "report_jaccard": 1.98,
+    "max_para_coverage": 15.44,
+    "max_para_index": 61,
+    "max_para_excerpt": "附录 B 复现方式与代码节选\n   运行环境：Python 3.12，依赖 pandas、matplotlib、python-\ndocx、openpyxl、py",
+    "code_max_coverage": 12.03,
+    "code_our_file": "02_分析/计算脚本/09_code_shots.py",
+    "code_other_file": "03_应用/build_dashboard.py",
+    "summary_coverage_ours": 0.48
+  },
   "202471002 毕鑫宇": {
-    "found_files": [],
-    "note": "未找到可比提交文件，无法量化；未将其作为已比对项。"
+    "found_files": [
+      "/tmp/bixy/202471002_毕鑫宇_题目G/04_报告/202471002-毕鑫宇-题目G.docx",
+      "/tmp/bixy/202471002_毕鑫宇_题目G/04_报告/202471002-毕鑫宇-题目G.pdf",
+      "/tmp/bixy/202471002_毕鑫宇_题目G/04_报告/202471002-毕鑫宇-题目G-实训报告.docx",
+      "/tmp/bixy/202471002_毕鑫宇_题目G/04_报告/202471002-毕鑫宇-题目G-实训报告.pdf",
+      "/home/user/.doubao/agent_mode/workspace/.sessions/38459114328029954/attachments/202471002-毕鑫宇-题目G-实训报告.docx",
+      "/home/user/.doubao/agent_mode/workspace/.sessions/38459114328029954/attachments/202471002-毕鑫宇-题目G-实训报告.pdf",
+      "/home/user/.doubao/agent_mode/workspace/.sessions/38459114328029954/attachments/202471002_毕鑫宇_题目G.zip"
+    ],
+    "note": "已纳入报告与代码比对；附件目录另有原始提交包。"
   }
 }
